@@ -1,0 +1,12 @@
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python
+  - ipykernel
+  - numpy
+  - pytorch
+  - matplotlib
+  - scikit-learn
+  - pandas
+  - seaborn
